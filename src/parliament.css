@@ -1,0 +1,44 @@
+/* Parliament layout */
+.parliament-arena {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.parliament-tier-top {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  width: 100%;
+}
+
+.parliament-tier-middle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1000px;
+  gap: 2rem;
+}
+
+.podium {
+  flex-grow: 1;
+  max-width: 600px;
+  text-align: center;
+  z-index: 10;
+  box-shadow: 0 0 40px rgba(99, 102, 241, 0.2);
+  border: 1px solid rgba(99, 102, 241, 0.4);
+}
+
+.podium textarea {
+  min-height: 120px;
+  font-size: 1.1rem;
+}
+
+.parliament-tier-top .ai-card,
+.parliament-tier-middle .ai-card {
+  width: 250px;
+  height: 250px;
+}
